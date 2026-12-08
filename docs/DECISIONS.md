@@ -118,17 +118,3 @@ I also verified CloudWatch logs, SNS email delivery, frontend/backend
 
 failover, database promotion, and restored streaming replication.
 
-
-
-\## AI Assistance
-
-
-
-I used Claude and ChatGPT for frontend generation, code assistance,
-
-AWS configuration guidance, troubleshooting, and documentation drafts.
-
-I applied the changes, ran the commands and tests, and checked the
-
-results in my deployed AWS environment.
-
