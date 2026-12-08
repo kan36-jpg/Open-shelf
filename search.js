@@ -124,6 +124,7 @@
     const li = document.createElement("li");
     const article = document.createElement("article");
     article.className = "book-card";
+    article.dataset.bookId = String(book.id);
 
     article.appendChild(buildCover(book, title));
 
@@ -176,10 +177,10 @@
     const noun = count === 1 ? "book" : "books";
     if (count === 0) {
       showStatus(query
-        ? "No books match \u201C" + query + "\u201D. Try a different title or author."
+        ? "No books match “" + query + "”. Try a different title or author."
         : "The catalog is empty right now.", false);
     } else if (query) {
-      showStatus("Showing " + count + " " + noun + " matching \u201C" + query + "\u201D.", false);
+      showStatus("Showing " + count + " " + noun + " matching “" + query + "”.", false);
     } else {
       showStatus("Showing all " + count + " " + noun + " in the catalog.", false);
     }
@@ -199,7 +200,7 @@
     const timer = setTimeout(() => { timedOut = true; controller.abort(); }, REQUEST_TIMEOUT_MS);
 
     setBusy(true);
-    showStatus(query ? "Searching for \u201C" + query + "\u201D\u2026" : "Loading the catalog\u2026", true);
+    showStatus(query ? "Searching for “" + query + "”…" : "Loading the catalog…", true);
 
     const params = new URLSearchParams({ q: query });
 
