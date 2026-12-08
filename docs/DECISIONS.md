@@ -118,3 +118,11 @@ I also verified CloudWatch logs, SNS email delivery, frontend/backend
 
 failover, database promotion, and restored streaming replication.
 
+
+
+
+
+
+
+The load balancers route requests to healthy frontend and backend instances. Failed instances must be restarted or replaced manually.
+
